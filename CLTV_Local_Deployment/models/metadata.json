@@ -1,0 +1,25 @@
+{
+  "model_name": "Hist Gradient Boosting",
+  "feature_columns": [
+    "gender",
+    "area",
+    "qualification",
+    "income",
+    "marital_status",
+    "vintage",
+    "claim_amount",
+    "num_policies",
+    "policy",
+    "type_of_policy"
+  ],
+  "metrics": {
+    "Model": "Hist Gradient Boosting",
+    "MAE": 44424.14396182472,
+    "RMSE": 84086.91372754889,
+    "R2": 0.11638039177779202,
+    "MedianAE": 20644.17249991018
+  },
+  "training_rows": 89392,
+  "validation_rows": 17879,
+  "target": "cltv"
+}
